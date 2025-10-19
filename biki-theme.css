@@ -1,0 +1,9 @@
+.biki_panel .nachricht_block.antwort .text:hover, .biki_panel .nachricht_block.system.NORMAL .text:hover {
+  background-color: rgba(255, 255, 255, 0.7) !important;
+  border: 0 !important;
+}
+
+.biki_panel .nachricht_block.antwort .text, .biki_panel .nachricht_block.system.NORMAL .text {
+  background-color: rgba(255, 255, 255, 0.23) !important;
+  border: 0 !important;
+}

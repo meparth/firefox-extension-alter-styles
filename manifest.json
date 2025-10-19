@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "version": "1.0",
+    "name": "Alternate Site Themes",
+    "description": "Manually alter theme colours for websites.",
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "alternate-site-themes@example.com"
+        }
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://biki.uni-bielefeld.de/biki/*"
+            ],
+            "css": [
+                "biki-theme.css"
+            ]
+        }
+    ],
+    "permissions": [
+        "activeTab"
+    ]
+}
